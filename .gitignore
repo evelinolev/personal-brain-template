@@ -1,0 +1,27 @@
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Secrets — passwords, API keys. Never go to GitHub.
+.env*
+**/.env*
+!.env.example
+
+# Documents and images don't belong in the brain (the brain is text).
+# Even if one ends up in the folder by accident, it won't go to GitHub.
+*.pdf
+*.PDF
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.heic
+*.HEIC
+*.docx
+*.xlsx
+*.zip
+
+# Claude Code's personal settings stay local.
+.claude/settings.local.json
